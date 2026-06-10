@@ -1,0 +1,16 @@
+bin/
+obj/
+node_modules/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.db
+*.db-journal
+*.log
+Directory.Build.props
+Directory.Build.targets
+.nuget/packages/
+.env
+*.local
